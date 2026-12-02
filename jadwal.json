@@ -1,1 +1,30 @@
-{"system":"LOPHIA CBT","exams":[]}
+{
+  "system": "LOPHIA CBT",
+  "edition": "FREE EDUCATION",
+  "schema_version": "1.0",
+  "version": "2.1",
+  "generated_at": "2026-12-02T04:00:02.857Z",
+  "timezone": "Asia/Makassar",
+  "school": {
+    "npsn": "40601851",
+    "name": "UPTD SMAN 1 Pasangkayu"
+  },
+  "exam_period": {
+    "name": "SIMULASI"
+  },
+  "exams": [
+    {
+      "id": "PP-X-2026-12-02-1100",
+      "subject_code": "PP-X",
+      "subject": "Pendidikan Pancasila",
+      "grade": "X",
+      "period": "SIMULASI",
+      "date": "2026-12-02",
+      "start_time": "11:00",
+      "end_time": "23:59",
+      "duration_minutes": 15,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScTzyTvVz5JlM4_hs2USRENUUgVPKBdsSl7P_apOmbM3HEEiw/viewform"
+    }
+  ]
+}
