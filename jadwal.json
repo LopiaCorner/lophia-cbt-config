@@ -3,14 +3,14 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-02T09:17:27.683Z",
+  "generated_at": "2026-12-02T10:31:52.686Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "40601851",
     "name": "UPTD SMAN 1 Pasangkayu"
   },
   "exam_period": {
-    "name": "SIMULASI"
+    "name": "SIMULASI02"
   },
   "exams": [
     {
@@ -24,6 +24,24 @@
       "end_time": "23:59",
       "duration_minutes": 15,
       "active": false,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScTzyTvVz5JlM4_hs2USRENUUgVPKBdsSl7P_apOmbM3HEEiw/viewform",
+      "prefill": {
+        "name": "entry.820278495",
+        "number": "entry.1680165650",
+        "class": "entry.1751877127"
+      }
+    },
+    {
+      "id": "PP-X-2026-12-02-1101",
+      "subject_code": "PP-X",
+      "subject": "Pendidikan Pancasila",
+      "grade": "X",
+      "period": "SIMULASI02",
+      "date": "2026-12-02",
+      "start_time": "11:01",
+      "end_time": "23:59",
+      "duration_minutes": 15,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScTzyTvVz5JlM4_hs2USRENUUgVPKBdsSl7P_apOmbM3HEEiw/viewform",
       "prefill": {
         "name": "entry.820278495",
